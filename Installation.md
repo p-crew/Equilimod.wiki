@@ -1,4 +1,3 @@
-# Installation
 The installation for Equilimod is designed to be very simple, and allows modded games to be stored alongside the vanilla game.
 
 ***

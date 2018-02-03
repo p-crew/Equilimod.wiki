@@ -1,4 +1,4 @@
-This page covers the `ModRegistry`, `Mod`, an `ModInfo` classes.
+This page covers the `ModRegistry`, `Mod`, and `ModInfo` classes.
 
 ***
 

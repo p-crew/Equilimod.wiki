@@ -6,3 +6,5 @@
     * [Basic mod outline](https://github.com/pcr3w/Equilimod/wiki/Mod-outline)
   * [Documentation](https://github.com/pcr3w/Equilimod/wiki/Documentation)
     * [Mod](https://github.com/pcr3w/Equilimod/wiki/Mod-documentation)
+    * [GUIs](https://github.com/pcr3w/Equilimod/wiki/GUI-documentation)
+  

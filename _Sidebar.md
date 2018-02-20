@@ -8,5 +8,6 @@
     * [Sending notifications](https://github.com/pcr3w/Equilimod/wiki/Sending-notifications)
   * [Documentation](https://github.com/pcr3w/Equilimod/wiki/Documentation)
     * [Mod](https://github.com/pcr3w/Equilimod/wiki/Mod-documentation)
+    * [Events](https://github.com/pcr3w/Equilimod/wiki/Events-documentation)
     * [GUIs](https://github.com/pcr3w/Equilimod/wiki/GUI-documentation)
     * [Textures](https://github.com/pcr3w/Equilimod/wiki/Textures-documentation)

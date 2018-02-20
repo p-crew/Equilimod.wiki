@@ -4,6 +4,7 @@
     * [Mods](https://github.com/pcr3w/Equilimod/wiki/Installing-mods)
   * [Modding](https://github.com/pcr3w/Equilimod/wiki/Modding)
     * [Basic mod outline](https://github.com/pcr3w/Equilimod/wiki/Mod-outline)
+    * [Sending notifications](https://github.com/pcr3w/Equilimod/wiki/Sending-notifications)
   * [Documentation](https://github.com/pcr3w/Equilimod/wiki/Documentation)
     * [Mod](https://github.com/pcr3w/Equilimod/wiki/Mod-documentation)
     * [GUIs](https://github.com/pcr3w/Equilimod/wiki/GUI-documentation)

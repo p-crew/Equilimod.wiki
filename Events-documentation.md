@@ -1,4 +1,4 @@
-This page covers the `Events`, `EventBus`, `GameEvent`, `GameTextLoadEvent`, `ParticleAtlasLoadEvent`, `BlueprintsLoadEvent`, and `BonusShopLoadEvent` classes.
+This page covers the `Events`, `EventBus`, `GameEvent`, `GameTextLoadEvent`, `ParticleAtlasLoadEvent`, and `BlueprintsLoadEvent` classes.
 
 ***
 
@@ -26,8 +26,6 @@ This enum contains all of the supported event types. As Equilimod is very early 
 | `POST_BLUEPRINT_LOAD` | `BlueprintsLoadEvent` | Runs after Equilinox loads all of the animal and plant blueprints. |
 | `PRE_TEXT_INIT` | `GameTextLoadEvent` | Runs before Equilinox loads all of the language data from disk. |
 | `POST_TEXT_INIT` | `GameTextLoadEvent` | Runs after Equilinox loads all of the language data from disk. |
-| `PRE_BONUS_SHOP_INIT` | `GameTextLoadEvent` | Runs before Equilinox initiates all of the items in the "bonus shop". |
-| `POST_BONUS_SHOP_INIT` | `GameTextLoadEvent` | Runs after Equilinox initiates all of the items in the "bonus shop". |
 | `PRE_GAME_UPDATE` | `GameEvent` | Runs before each update tick in-game. |
 | `POST_GAME_UPDATE` | `GameEvent` | Runs after each update tick in-game. |
 
@@ -41,4 +39,32 @@ The most basic event-data class, from which all other data classes extend.
 | -- | -- | -- | -- |
 | `getType` | None | `Events` | Returns the type of the event. |
 
-# UNFINISHED
+***
+
+## `ParticleAtlasLoadEvent` extends `GameEvent`
+The event-data class for Equilinox's particle atlas loading stages.
+
+### Methods
+| Name | Arguments | Return type | Description |
+| -- | -- | -- | -- |
+| `getParticleTextures` | None | `Map<Integer, ParticleTexture>` | Returns the internal particle atlas mappings. |
+
+***
+
+## `GameTextLoadEvent` extends `GameEvent`
+The event-data class for Equilinox's external text loading stages.
+
+### Methods
+| Name | Arguments | Return type | Description |
+| -- | -- | -- | -- |
+| `getGameTexts` | None | `Map<Integer, List<String>>` | Returns the mappings of language Strings used in the game. |
+
+***
+
+## `BlueprintsLoadEvent` extends `GameEvent`
+The event-data class for Equilinox's entity blueprint loading stages.
+
+### Methods
+| Name | Arguments | Return type | Description |
+| -- | -- | -- | -- |
+| `getBlueprints` | None | `Map<Integer, Blueprint>` | Returns the mappings of entity blueprints in the game. |

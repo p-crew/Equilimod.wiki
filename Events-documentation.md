@@ -26,6 +26,7 @@ This enum contains all of the supported event types. As Equilimod is very early 
 | `POST_BLUEPRINT_LOAD` | `BlueprintsLoadEvent` | Runs after Equilinox loads all of the animal and plant blueprints. |
 | `PRE_TEXT_INIT` | `GameTextLoadEvent` | Runs before Equilinox loads all of the language data from disk. |
 | `POST_TEXT_INIT` | `GameTextLoadEvent` | Runs after Equilinox loads all of the language data from disk. |
+| `READY` | `GameEvent` | Runs once the game has loaded and the start screen is shown. |
 | `PRE_GAME_UPDATE` | `GameEvent` | Runs before each update tick in-game. |
 | `POST_GAME_UPDATE` | `GameEvent` | Runs after each update tick in-game. |
 

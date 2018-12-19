@@ -15,6 +15,6 @@
     * [Textures](https://github.com/pcr3w/Equilimod/wiki/Textures-documentation)
     * [Tasks](https://github.com/pcr3w/Equilimod/wiki/Tasks-documentation)
   * Useful pages
-    * [Entity IDs](https://github.com/pcr3w/Equilimod/wiki/Entity-ids)
+    * [Entity IDs/classifications](https://github.com/pcr3w/Equilimod/wiki/Entity-ids)
     * [Task IDs](https://github.com/pcr3w/Equilimod/wiki/Task-IDs)
     * [Classification explained](https://github.com/pcr3w/Equilimod/wiki/Classification)

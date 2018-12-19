@@ -14,3 +14,4 @@
     * [Tasks](https://github.com/pcr3w/Equilimod/wiki/Tasks-documentation)
   * Useful pages
     * [Entity IDs](https://github.com/pcr3w/Equilimod/wiki/Entity-ids)
+    * [Task IDs](https://github.com/pcr3w/Equilimod/wiki/Task-IDs)

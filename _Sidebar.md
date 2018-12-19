@@ -5,7 +5,7 @@
   * [Modding](https://github.com/pcr3w/Equilimod/wiki/Modding)
     * [Basic mod outline](https://github.com/pcr3w/Equilimod/wiki/Mod-outline)
     * [Intercepting events](https://github.com/pcr3w/Equilimod/wiki/Intercepting-events)
-    * [Sending notifications](https://github.com/pcr3w/Equilimod/wiki/Sending-notifications)
+    * [Adding new tasks](https://github.com/pcr3w/Equilimod/wiki/Adding-tasks)
   * [Documentation](https://github.com/pcr3w/Equilimod/wiki/Documentation)
     * [Mod](https://github.com/pcr3w/Equilimod/wiki/Mod-documentation)
     * [Events](https://github.com/pcr3w/Equilimod/wiki/Events-documentation)

@@ -1,152 +1,154 @@
-Here you can find a comprehensive list of the IDs of entities in Equilinox - useful for when modding. This has been taken directly from the source, so there may be entity files packaged with the game that cannot be found here.
+Here you can find a comprehensive list of the IDs and classifications of entities in Equilinox - useful for when modding. This has been taken directly from the source, so there may be entity files packaged with the game that cannot be found here.
+
+The classification states the classification group that the entity is in, whilst the full classification code refers directly to the entity.
 
 ***
 
-| ID | Name |
-| -- | -- |
-| 1 | Sheep |
-| 2 | Oak Tree |
-| 3 | Berry Bush |
-| 4 | Juniper Tree |
-| 5 | Acer Tree |
-| 6 | Brown Rock |
-| 7 | Heather |
-| 8 | Chicken |
-| 9 | Brown Stones |
-| 10 | Fern |
-| 11 | Wheat |
-| 12 | Turtle |
-| 13 | Kelp |
-| 14 | Trout |
-| 15 | Redfish |
-| 16 | Water Lily |
-| 17 | Seaweed |
-| 18 | Cactus |
-| 19 | Prickly Pear |
-| 20 | Grass Tuft |
-| 21 | Yucca |
-| 23 | Pike |
-| 25 | Birch Tree |
-| 26 | Pink Tree |
-| 27 | Palm Tree |
-| 28 | Tall Tree |
-| 30 | Cherry Tree |
-| 31 | Tall Mushroom |
-| 32 | Apple Tree |
-| 33 | Apple |
-| 35 | Jungle Rocks |
-| 36 | Jungle Plant |
-| 37 | Vine Tree |
-| 38 | Frog |
-| 39 | Jungle Mushroom |
-| 40 | Coconut |
-| 41 | Rabbit |
-| 42 | Red Tree |
-| 43 | Banana Tree |
-| 44 | Banana |
-| 45 | Carrot |
-| 46 | Umbrella Tree |
-| 47 | Orange Tree |
-| 48 | Orange |
-| 49 | Squirrel |
-| 50 | Wild Boar |
-| 51 | Potato Plant |
-| 52 | Guinea Pig |
-| 53 | Potato |
-| 54 | Large Tree |
-| 55 | Butterfly |
-| 56 | Bee |
-| 57 | Hive |
-| 58 | Slimy Tree |
-| 59 | Red Mushroom |
-| 60 | Swamp Grass |
-| 62 | Tomato Plant |
-| 63 | Toucan |
-| 64 | Sparrow |
-| 65 | Duck |
-| 66 | Eucalyptus Tree |
-| 67 | Spiral Tree |
-| 68 | Nest |
-| 69 | Sycamore Tree |
-| 70 | Bamboo |
-| 71 | Blueberry Bush |
-| 72 | Wolf |
-| 73 | Desert Hare |
-| 74 | Toad |
-| 75 | Lizard |
-| 76 | Clown Fish |
-| 78 | Bear |
-| 79 | Warthog |
-| 80 | Tulip |
-| 81 | Cedar Tree |
-| 83 | Spruce Tree |
-| 84 | Fox |
-| 85 | Camel |
-| 89 | Beaver |
-| 92 | Goat |
-| 94 | Mango Tree |
-| 99 | Deer |
-| 101 | Tree Bark |
-| 102 | Beaver Lodge |
-| 103 | Snap Dragon |
-| 104 | Meat |
-| 105 | Wild Mint |
-| 106 | Sage |
-| 107 | Oregano |
-| 108 | Rosemary |
-| 109 | Flower Tree |
-| 110 | Willow Tree |
-| 111 | Jungle Flower |
-| 112 | Elm Tree |
-| 113 | Wobbly Tree |
-| 114 | Daisy |
-| 115 | Buttercup |
-| 116 | Poppy |
-| 117 | Tropical Flower |
-| 118 | Bluebell |
-| 119 | Button Mushroom |
-| 120 | Small Cactus |
-| 121 | Giant Cactus |
-| 122 | Desert Tree |
-| 123 | Jungle Grass |
-| 124 | Ficus Tree |
-| 125 | Canopy Tree |
-| 126 | Tropical Mushroom |
-| 127 | Primrose |
-| 128 | Flowery Grass |
-| 129 | Tropical Plant |
-| 130 | Leafy Plant |
-| 131 | Pine Tree |
-| 132 | Fir Tree |
-| 133 | Holly Bush |
-| 134 | Snow Rocks |
-| 135 | Red Maple Tree |
-| 136 | Tropical Seaweed |
-| 137 | Nut Tree |
-| 138 | Nut |
-| 139 | Bird Meat |
-| 140 | Small Meat |
-| 141 | Mango |
-| 142 | Turnip |
-| 143 | Bulrush |
-| 144 | Swamp Flower |
-| 145 | Peacock |
-| 146 | Dead Tree |
-| 148 | Barley |
-| 149 | Lush Grass |
-| 150 | Ash Tree |
-| 151 | Rose |
-| 152 | Lily |
-| 153 | Sunflower |
-| 154 | Pansies |
-| 155 | Pagoda Tree |
-| 156 | Autumnal Tree |
-| 157 | Healbloom |
-| 158 | Orange |
-| 159 | Witchwood Tree |
-| 160 | Witchwood Fruit |
-| 161 | Dove |
-| 162 | Stones |
-| 163 | Rock |
-| 165 | Coral |
-| 166 | Shell |
+| ID | Name | Classification | Full classification code |
+| -- | -- | -- | -- |
+| 1 | Sheep | ahm | ahm1 |
+| 2 | Oak Tree | ptw | ptw2 |
+| 3 | Berry Bush | pbf | pbf3 |
+| 4 | Juniper Tree | ptf | ptf4 |
+| 5 | Acer Tree | ptf | ptf5 |
+| 6 | Brown Rock | erl | erl6 |
+| 7 | Heather | pnf | pnf7 |
+| 8 | Chicken | abs | abs8 |
+| 9 | Brown Stones | ers | ers9 |
+| 10 | Fern | pnx | pnx10 |
+| 11 | Wheat | png | png11 |
+| 12 | Turtle | ar | ar12 |
+| 13 | Kelp | pnw | pnw13 |
+| 14 | Trout | afs | afs14 |
+| 15 | Redfish | afs | afs15 |
+| 16 | Water Lily | pnw | pnw16 |
+| 17 | Seaweed | pnw | pnw17 |
+| 18 | Cactus | pc | pc18 |
+| 19 | Prickly Pear | pc | pc19 |
+| 20 | Grass Tuft | png | png20 |
+| 21 | Yucca | pc | pc21 |
+| 23 | Pike | afb | afb23 |
+| 25 | Birch Tree | ptg | ptg25 |
+| 26 | Pink Tree | ptl | ptl26 |
+| 27 | Palm Tree | ptt | ptt27 |
+| 28 | Tall Tree | ptf | ptf28 |
+| 30 | Cherry Tree | ptl | ptl30 |
+| 31 | Tall Mushroom | pnm | pnm31 |
+| 32 | Apple Tree | ptw | ptw32 |
+| 33 | Apple | ef | ef33 |
+| 35 | Jungle Rocks | erl | erl35 |
+| 36 | Jungle Plant | pbl | pbl36 |
+| 37 | Vine Tree | ptj | ptj37 |
+| 38 | Frog | ar | ar38 |
+| 39 | Jungle Mushroom | pnm | pnm39 |
+| 40 | Coconut | ef | ef40 |
+| 41 | Rabbit | ahs | ahs41 |
+| 42 | Red Tree | ptl | ptl42 |
+| 43 | Banana Tree | ptt | ptt43 |
+| 44 | Banana | ef | ef44 |
+| 45 | Carrot | pnv | pnv45 |
+| 46 | Umbrella Tree | ptd | ptd46 |
+| 47 | Orange Tree | ptt | ptt47 |
+| 48 | Orange | ef | ef48 |
+| 49 | Squirrel | ahs | ahs49 |
+| 50 | Wild Boar | ahm | ahm50 |
+| 51 | Potato Plant | pnv | pnv51 |
+| 52 | Guinea Pig | ahs | ahs52 |
+| 53 | Potato | ev | ev53 |
+| 54 | Large Tree | ptf | ptf54 |
+| 55 | Butterfly | ai | ai55 |
+| 56 | Bee | ai | ai56 |
+| 57 | Hive | es | es57 |
+| 58 | Slimy Tree | pts | pts58 |
+| 59 | Red Mushroom | pnm | pnm59 |
+| 60 | Swamp Grass | png | png60 |
+| 62 | Tomato Plant | pbf | pbf62 |
+| 63 | Toucan | abs | abs63 |
+| 64 | Sparrow | abs | abs64 |
+| 65 | Duck | abs | abs65 |
+| 66 | Eucalyptus Tree | ptg | ptg66 |
+| 67 | Spiral Tree | ptl | ptl67 |
+| 68 | Nest | es | es68 |
+| 69 | Sycamore Tree | ptw | ptw69 |
+| 70 | Bamboo | pbl | pbl70 |
+| 71 | Blueberry Bush | pbf | pbf71 |
+| 72 | Wolf | acl | acl72 |
+| 73 | Desert Hare | ahs | ahs73 |
+| 74 | Toad | ar | ar74 |
+| 75 | Lizard | ar | ar75 |
+| 76 | Clown Fish | afs | afs76 |
+| 78 | Bear | ahl | ahl78 |
+| 79 | Warthog | ahm | ahm79 |
+| 80 | Tulip | pnf | pnf80 |
+| 81 | Cedar Tree | ptf | ptf81 |
+| 83 | Spruce Tree | ptm | ptm83 |
+| 84 | Fox | acs | acs84 |
+| 85 | Camel | ahl | ahl85 |
+| 89 | Beaver | ahs | ahs89 |
+| 92 | Goat | ahm | ahm92 |
+| 94 | Mango Tree | ptt | ptt94 |
+| 99 | Deer | ahm | ahm99 |
+| 101 | Tree Bark | eo | eo101 |
+| 102 | Beaver Lodge | es | es102 |
+| 103 | Snap Dragon | pnf | pnf103 |
+| 104 | Meat | em | em104 |
+| 105 | Wild Mint | pnh | pnh105 |
+| 106 | Sage | pnh | pnh106 |
+| 107 | Oregano | pnh | pnh107 |
+| 108 | Rosemary | pnh | pnh108 |
+| 109 | Flower Tree | ptt | ptt109 |
+| 110 | Willow Tree | pts | pts110 |
+| 111 | Jungle Flower | pnf | pnf111 |
+| 112 | Elm Tree | ptw | ptw112 |
+| 113 | Wobbly Tree | ptg | ptg113 |
+| 114 | Daisy | pnf | pnf114 |
+| 115 | Buttercup | pnf | pnf115 |
+| 116 | Poppy | pnf | pnf116 |
+| 117 | Tropical Flower | pnf | pnf117 |
+| 118 | Bluebell | pnf | pnf118 |
+| 119 | Button Mushroom | pnm | pnm119 |
+| 120 | Small Cactus | pc | pc120 |
+| 121 | Giant Cactus | pc | pc121 |
+| 122 | Desert Tree | ptd | ptd122 |
+| 123 | Jungle Grass | png | png123 |
+| 124 | Ficus Tree | ptj | ptj124 |
+| 125 | Canopy Tree | ptj | ptj125 |
+| 126 | Tropical Mushroom | pnm | pnm126 |
+| 127 | Primrose | pnf | pnf127 |
+| 128 | Flowery Grass | png | png128 |
+| 129 | Tropical Plant | pbl | pbl129 |
+| 130 | Leafy Plant | pbl | pbl130 |
+| 131 | Pine Tree | ptm | ptm131 |
+| 132 | Fir Tree | ptm | ptm132 |
+| 133 | Holly Bush | pbf | pbf133 |
+| 134 | Snow Rocks | erl | erl134 |
+| 135 | Red Maple Tree | ptg | ptg135 |
+| 136 | Tropical Seaweed | pnw | pnw136 |
+| 137 | Nut Tree | ptw | ptw137 |
+| 138 | Nut | en | en138 |
+| 139 | Bird Meat | em | em139 |
+| 140 | Small Meat | em | em140 |
+| 141 | Mango | ef | ef141 |
+| 142 | Turnip | pnv | pnv142 |
+| 143 | Bulrush | pnw | pnw143 |
+| 144 | Swamp Flower | pnf | pnf144 |
+| 145 | Peacock | abs | abs145 |
+| 146 | Dead Tree | pts | pts146 |
+| 148 | Barley | png | png148 |
+| 149 | Lush Grass | png | png149 |
+| 150 | Ash Tree | ptw | ptw150 |
+| 151 | Rose | pnf | pnf151 |
+| 152 | Lily | pnf | pnf152 |
+| 153 | Sunflower | pnf | pnf153 |
+| 154 | Pansies | pnf | pnf154 |
+| 155 | Pagoda Tree | ptg | ptg155 |
+| 156 | Autumnal Tree | ptg | ptg156 |
+| 157 | Healbloom | pnf | pnf157 |
+| 158 | Orange | ef | ef158 |
+| 159 | Witchwood Tree | ptj | ptj159 |
+| 160 | Witchwood Fruit | ef | ef160 |
+| 161 | Dove | abs | abs161 |
+| 162 | Stones | ers | ers162 |
+| 163 | Rock | erl | erl163 |
+| 165 | Coral | pnw | pnw165 |
+| 166 | Shell | ers | ers166 |

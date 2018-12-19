@@ -6,6 +6,8 @@
     * [Basic mod outline](https://github.com/pcr3w/Equilimod/wiki/Mod-outline)
     * [Intercepting events](https://github.com/pcr3w/Equilimod/wiki/Intercepting-events)
     * [Adding new tasks](https://github.com/pcr3w/Equilimod/wiki/Adding-tasks)
+    * [Custom entities](https://github.com/pcr3w/Equilimod/wiki/Custom-entities)
+      * [Modelling](https://github.com/pcr3w/Equilimod/wiki/Custom-entity-modelling)
   * [Documentation](https://github.com/pcr3w/Equilimod/wiki/Documentation)
     * [Mod](https://github.com/pcr3w/Equilimod/wiki/Mod-documentation)
     * [Events](https://github.com/pcr3w/Equilimod/wiki/Events-documentation)

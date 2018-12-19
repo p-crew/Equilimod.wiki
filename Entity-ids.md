@@ -5,150 +5,148 @@ Here you can find a comprehensive list of the IDs of entities in Equilinox - use
 | ID | Name |
 | -- | -- |
 | 1 | Sheep |
-| 2 | Oak |
-| 3 | BerryBush |
-| 4 | JuniperTree |
-| 5 | Acer |
-| 6 | Rocks |
+| 2 | Oak Tree |
+| 3 | Berry Bush |
+| 4 | Juniper Tree |
+| 5 | Acer Tree |
+| 6 | Brown Rock |
 | 7 | Heather |
 | 8 | Chicken |
-| 9 | Pebbles |
+| 9 | Brown Stones |
 | 10 | Fern |
 | 11 | Wheat |
-| 12 | Tortoise |
+| 12 | Turtle |
 | 13 | Kelp |
 | 14 | Trout |
-| 15 | Herring |
-| 16 | Lilly |
+| 15 | Redfish |
+| 16 | Water Lily |
 | 17 | Seaweed |
 | 18 | Cactus |
-| 19 | PricklyPear |
-| 20 | Grass |
+| 19 | Prickly Pear |
+| 20 | Grass Tuft |
 | 21 | Yucca |
 | 23 | Pike |
-| 25 | BirchTree |
-| 26 | PinkTree |
-| 27 | PalmTree |
-| 28 | TallTree |
-| 30 | CherryTree |
-| 31 | Mushroom |
-| 32 | AppleTree |
+| 25 | Birch Tree |
+| 26 | Pink Tree |
+| 27 | Palm Tree |
+| 28 | Tall Tree |
+| 30 | Cherry Tree |
+| 31 | Tall Mushroom |
+| 32 | Apple Tree |
 | 33 | Apple |
-| 35 | JungleRocks |
-| 36 | JunglePlant |
-| 37 | VineTree |
+| 35 | Jungle Rocks |
+| 36 | Jungle Plant |
+| 37 | Vine Tree |
 | 38 | Frog |
-| 39 | JungleMushroom |
+| 39 | Jungle Mushroom |
 | 40 | Coconut |
 | 41 | Rabbit |
-| 42 | RedTree |
-| 43 | BananaTree |
+| 42 | Red Tree |
+| 43 | Banana Tree |
 | 44 | Banana |
 | 45 | Carrot |
-| 46 | UmbrellaTree |
-| 47 | OrangeTree |
+| 46 | Umbrella Tree |
+| 47 | Orange Tree |
 | 48 | Orange |
 | 49 | Squirrel |
-| 50 | Boar |
-| 51 | PotatoPlant |
-| 52 | GuineaPig |
+| 50 | Wild Boar |
+| 51 | Potato Plant |
+| 52 | Guinea Pig |
 | 53 | Potato |
-| 54 | LargeTree |
+| 54 | Large Tree |
 | 55 | Butterfly |
 | 56 | Bee |
 | 57 | Hive |
-| 58 | SwampTree |
-| 59 | RedMushroom |
-| 60 | LongGrass |
-| 62 | TomatoPlant |
+| 58 | Slimy Tree |
+| 59 | Red Mushroom |
+| 60 | Swamp Grass |
+| 62 | Tomato Plant |
 | 63 | Toucan |
 | 64 | Sparrow |
 | 65 | Duck |
-| 66 | Eucalyptus |
-| 67 | SpiralTree |
+| 66 | Eucalyptus Tree |
+| 67 | Spiral Tree |
 | 68 | Nest |
-| 69 | SpindleTree |
+| 69 | Sycamore Tree |
 | 70 | Bamboo |
-| 71 | BlueberryBush |
+| 71 | Blueberry Bush |
 | 72 | Wolf |
-| 73 | DesertHare |
+| 73 | Desert Hare |
 | 74 | Toad |
 | 75 | Lizard |
-| 76 | ClownFish |
+| 76 | Clown Fish |
 | 78 | Bear |
 | 79 | Warthog |
 | 80 | Tulip |
-| 81 | ForestTree |
-| 83 | TallFir |
+| 81 | Cedar Tree |
+| 83 | Spruce Tree |
 | 84 | Fox |
+| 85 | Camel |
 | 89 | Beaver |
 | 92 | Goat |
-| 94 | MangoTree |
+| 94 | Mango Tree |
 | 99 | Deer |
-| 100 | Twig |
-| 101 | Bark |
-| 102 | Den |
-| 103 | SnapDragon |
+| 101 | Tree Bark |
+| 102 | Beaver Lodge |
+| 103 | Snap Dragon |
 | 104 | Meat |
-| 105 | WildMint |
+| 105 | Wild Mint |
 | 106 | Sage |
 | 107 | Oregano |
 | 108 | Rosemary |
-| 109 | FlowerTree |
-| 110 | Willow |
-| 111 | BigFlower |
-| 112 | ElmTree |
-| 113 | BirchTree3 |
+| 109 | Flower Tree |
+| 110 | Willow Tree |
+| 111 | Jungle Flower |
+| 112 | Elm Tree |
+| 113 | Wobbly Tree |
 | 114 | Daisy |
 | 115 | Buttercup |
 | 116 | Poppy |
-| 117 | TropicalFlower |
+| 117 | Tropical Flower |
 | 118 | Bluebell |
-| 119 | ButtonMushroom |
-| 120 | SmallCactus |
-| 121 | GiantCactus |
-| 122 | DesertTree |
-| 123 | JungleGrass |
-| 124 | SmallJungleTree |
-| 125 | TallJungleTree |
-| 126 | SpecialMushroom |
-| 127 | LushFlower |
-| 128 | FloweryGrass |
-| 129 | TropicalPlant |
-| 130 | LeafyPlant |
-| 131 | PineTree |
-| 132 | FirTree |
-| 133 | HollyBush |
-| 135 | RedMaple |
-| 136 | TropicalSeaweed |
-| 137 | NutTree |
+| 119 | Button Mushroom |
+| 120 | Small Cactus |
+| 121 | Giant Cactus |
+| 122 | Desert Tree |
+| 123 | Jungle Grass |
+| 124 | Ficus Tree |
+| 125 | Canopy Tree |
+| 126 | Tropical Mushroom |
+| 127 | Primrose |
+| 128 | Flowery Grass |
+| 129 | Tropical Plant |
+| 130 | Leafy Plant |
+| 131 | Pine Tree |
+| 132 | Fir Tree |
+| 133 | Holly Bush |
+| 134 | Snow Rocks |
+| 135 | Red Maple Tree |
+| 136 | Tropical Seaweed |
+| 137 | Nut Tree |
 | 138 | Nut |
-| 139 | BirdMeat |
-| 140 | SmallMeat |
+| 139 | Bird Meat |
+| 140 | Small Meat |
 | 141 | Mango |
 | 142 | Turnip |
-| 143 | Bullrush |
-| 144 | SwampFlower |
+| 143 | Bulrush |
+| 144 | Swamp Flower |
 | 145 | Peacock |
-| 146 | DeadTree |
+| 146 | Dead Tree |
 | 148 | Barley |
-| 149 | LushGrass |
-| 150 | PerfectTree |
+| 149 | Lush Grass |
+| 150 | Ash Tree |
 | 151 | Rose |
 | 152 | Lily |
-| 153 | SunFlower |
+| 153 | Sunflower |
 | 154 | Pansies |
-| 155 | FloppyTree |
-| 156 | NewTree |
+| 155 | Pagoda Tree |
+| 156 | Autumnal Tree |
 | 157 | Healbloom |
-| 158 | Seed |
-| 159 | WitchWood |
-| 160 | WitchWoodFruit |
+| 158 | Orange |
+| 159 | Witchwood Tree |
+| 160 | Witchwood Fruit |
 | 161 | Dove |
 | 162 | Stones |
-| 163 | Boulders |
-| 85 | Camel |
-| 164 | Spit |
+| 163 | Rock |
 | 165 | Coral |
 | 166 | Shell |
-| 134 | SnowRocks |

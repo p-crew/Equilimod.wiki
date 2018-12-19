@@ -1,0 +1,3 @@
+Adding custom entities is a lot more involved than any other modding because of the modelling and all of the components that need to be added. For this reason, the custom entity tutorial will be broken down into several stages.
+
+# To be continued...

@@ -41,4 +41,4 @@ There are currently several other event types with Equilimod, but they will not 
 
 ***
 
-Next time, we'll be looking at how the notifications we used today actually work, and we'll be loading our own custom images for them.
+Next time, we'll be moving onto actual game content, looking at adding our own custom tasks to the game.

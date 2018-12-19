@@ -1,0 +1,1 @@
+Thanks for visiting this wiki. Don't forget to check out [Equilinox](https://equilinox.com/)!

@@ -17,4 +17,4 @@
   * Useful pages
     * [Entity IDs/classifications](https://github.com/pcr3w/Equilimod/wiki/Entity-ids)
     * [Task IDs](https://github.com/pcr3w/Equilimod/wiki/Task-IDs)
-    * [Classifications explained](https://github.com/pcr3w/Equilimod/wiki/Classification)
+    * [Classifications explained](https://github.com/pcr3w/Equilimod/wiki/Classifications-explained)

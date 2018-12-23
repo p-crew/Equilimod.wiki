@@ -9,6 +9,7 @@ Please note that Equilinox will only display one "object" at a time, so if you h
 ![](https://i.imgur.com/vbdEvs5.png)
 
 Ensure that when exporting, the following options are chosen, else there may be issues when the model is imported.
+
 ![](https://i.imgur.com/xj97OHT.png)
 
 Once you export, you should end up with two files (if you've added colour): a MTL and an OBJ file. The names of the object parts are important as they are used to determine the models to show during different growth stages of a living entity.

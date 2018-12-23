@@ -11,7 +11,7 @@ This purely static class is used to register new tasks with the game and has onl
 | `registerTask` | `{}` | `void` | Registers the given task object with Equilinox. |
 
 #### Settings object for `registerTask`
-The `registerTask` takes a JavaScript object which **can** have the following properties:
+The `registerTask` method takes a JavaScript object which **can** have the following properties:
 
 | Name | Type | Required? | Description |
 | -- | -- | -- | -- |

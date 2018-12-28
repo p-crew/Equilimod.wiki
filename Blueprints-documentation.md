@@ -41,7 +41,6 @@ The `water` property **can** have the following properties:
 
 | Name | Type | Required? | Description |
 | -- | -- | -- | -- |
-| `file` | `String` | Yes | The name of the object file for the model (located in `assets/model/`). |
+| `files` | `String[]` | Yes | The names of the object files for the models (located in `assets/model/`). These should be in the order of growth of the entity. |
 | `size` | `float` | Yes | The relative size of the in-game model compared to the model file (e.g. `2.0` for double the size). |
 | `wobbleFactor` | `float` | No | How much the model of the entity should wobble (this only works for entities that do not move). |
-| `order` | `String[]` | No | The order in which sub-models should be loaded (each entry being the name of the sub-model). This determines the order of models for growing entities. |

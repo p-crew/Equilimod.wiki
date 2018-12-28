@@ -12,6 +12,7 @@
   * [Documentation](https://github.com/pcr3w/Equilimod/wiki/Documentation)
     * [Mod](https://github.com/pcr3w/Equilimod/wiki/Mod-documentation)
     * [Events](https://github.com/pcr3w/Equilimod/wiki/Events-documentation)
+    * [Audio](https://github.com/pcr3w/Equilimod/wiki/Audio-documentation)
     * [GUIs](https://github.com/pcr3w/Equilimod/wiki/GUI-documentation)
     * [Textures](https://github.com/pcr3w/Equilimod/wiki/Textures-documentation)
     * [Tasks](https://github.com/pcr3w/Equilimod/wiki/Tasks-documentation)

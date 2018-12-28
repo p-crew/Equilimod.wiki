@@ -38,7 +38,8 @@ BlueprintRegistry.registerBlueprint({
    // this is very important as it tells Equilinox which model to use, and how to display it
    model : {
       // we only need to give the OBJ file; Equilimod will automatically load any required MTL files
-      file : "present.obj",
+      // as the present cannot grow, there is only one model
+      files : ["present.obj"],
       // the model should have a 1:1 scale in game (the same sizes as in the model file)
       size : 1
    },

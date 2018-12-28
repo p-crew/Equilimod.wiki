@@ -104,3 +104,9 @@ Rewards the player with one or a number of tasks that they can then complete.
 
 #### Constructor
 The constructor takes a single integer-array argument stating the IDs of the new tasks (e.g. `new ShopItemReward([263, 832])`).
+
+### `MusicReward`
+Rewards the player with a new music track to listen to.
+
+#### Constructor
+The constructor takes a single integer argument stating the ID of the rewarded music track (e.g. `new MusicReward(988)` for a track with an ID of `988`).

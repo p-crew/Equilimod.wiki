@@ -99,4 +99,4 @@ As you can see, the second task has become linked to the first, and so cannot be
 
 I'd strongly encourage you to play around with creating a variety of different tasks. You can find the different requirements and rewards [here](https://github.com/pcr3w/Equilimod/wiki/Tasks-documentation), and the IDs of base game entities are on [a cheatsheet](https://github.com/pcr3w/Equilimod/wiki/Entity-ids).
 
-The next part of these tutorials will be a lot longer, as we'll be covering creating your own entities. This is more involved due to the large number of things that entities can have.
+Next time, we'll be looking at a very simple task - adding custom music tracks to the game.

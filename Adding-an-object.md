@@ -59,3 +59,5 @@ Loading the game up shows that the modding has been successful:
 ***
 
 Today was the first time that we added an actual entity into the game, albeit a very basic one. Next time, we'll be looking at adding a growing plant to the game. This will require a little bit more modelling and some components in the entity blueprint.
+
+The next tutorial will focus on the modelling required, with another tutorial after it going through adding the entity to your mod.

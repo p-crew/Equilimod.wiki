@@ -31,4 +31,16 @@ The `breeding` property takes a JavaScript object which *can* have the following
 | `secret` | `boolean` | No | True if the species is secret and should be hidden from the evolution tree. |
 | `requirements` | `Requirement[]` | No | The requirements that need to be met in order for the entity's parent to be evolved into the entity. |
 
+## Deaths
+These types describe what happens when an entity dies.
+
+### `FadeDeath`
+Slowly fades away the entity until it disappears.
+
+#### Constructor
+The constructor takes a single float argument defining the number of seconds it takes the entity to disappear, e.g. `new FadeDeath(5)` for 5 seconds.
+
+### `FloatDeath`
+Causes the entity to turn upside-down and float to the surface of the water. This should only be used for under-water entities. There are no arguments for the constructor.
+
 # TO BE CONTINUED

@@ -169,5 +169,3 @@ States the biomes which the entity does not like to live in.
 
 #### Constructor
 The constructor takes an `int[]` and float argument, stating the IDs of all of the biomes that the entity does not like, and how important this factor is, from a scale of 0-1 respectively, e.g. `new UnsuitableBiomesFactor([BiomeCodes.SWAMP, BiomeCodes.SNOW], 0.8)` states that the entity does not like the swamp or snow biomes, with the factor being fairly important.
-
-# TO BE CONTINUED

@@ -10,6 +10,7 @@
     * [Custom entities](https://github.com/pcr3w/Equilimod/wiki/Custom-entities)
       * [Modelling](https://github.com/pcr3w/Equilimod/wiki/Custom-entity-modelling)
       * [Custom object](https://github.com/pcr3w/Equilimod/wiki/Adding-an-object)
+      * [Custom plant](https://github.com/pcr3w/Equilimod/wiki/Adding-a-plant)
   * [Documentation](https://github.com/pcr3w/Equilimod/wiki/Documentation)
     * [Mod](https://github.com/pcr3w/Equilimod/wiki/Mod-documentation)
     * [Events](https://github.com/pcr3w/Equilimod/wiki/Events-documentation)

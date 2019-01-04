@@ -17,6 +17,7 @@
     * [Audio](https://github.com/pcr3w/Equilimod/wiki/Audio-documentation)
     * [GUIs](https://github.com/pcr3w/Equilimod/wiki/GUI-documentation)
     * [Textures](https://github.com/pcr3w/Equilimod/wiki/Textures-documentation)
+    * [Particles](https://github.com/pcr3w/Equilimod/wiki/Particle-system-documentation)
     * [Tasks](https://github.com/pcr3w/Equilimod/wiki/Tasks-documentation)
     * [Blueprints (entities)](https://github.com/pcr3w/Equilimod/wiki/Blueprints-documentation)
       * [Life component](https://github.com/pcr3w/Equilimod/wiki/Life-component-documentation)

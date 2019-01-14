@@ -19,6 +19,7 @@
     * [Textures](https://github.com/pcr3w/Equilimod/wiki/Textures-documentation)
     * [Particles](https://github.com/pcr3w/Equilimod/wiki/Particle-system-documentation)
     * [Tasks](https://github.com/pcr3w/Equilimod/wiki/Tasks-documentation)
+    * [Biomes](https://github.com/pcr3w/Equilimod/wiki/Biome-documentation)
     * [Blueprints (entities)](https://github.com/pcr3w/Equilimod/wiki/Blueprints-documentation)
       * [Simple components](https://github.com/pcr3w/Equilimod/wiki/Simple-components-documentation)
       * [Life component](https://github.com/pcr3w/Equilimod/wiki/Life-component-documentation)

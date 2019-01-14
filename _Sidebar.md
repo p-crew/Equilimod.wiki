@@ -21,6 +21,7 @@
     * [Tasks](https://github.com/pcr3w/Equilimod/wiki/Tasks-documentation)
     * [Blueprints (entities)](https://github.com/pcr3w/Equilimod/wiki/Blueprints-documentation)
       * [Life component](https://github.com/pcr3w/Equilimod/wiki/Life-component-documentation)
+      * [Growth component](https://github.com/pcr3w/Equilimod/wiki/Growth-component-documentation)
   * Useful pages
     * [Entity IDs/classifications](https://github.com/pcr3w/Equilimod/wiki/Entity-ids)
     * [Task IDs](https://github.com/pcr3w/Equilimod/wiki/Task-IDs)

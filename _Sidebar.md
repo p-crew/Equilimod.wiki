@@ -23,6 +23,7 @@
     * [Blueprints (entities)](https://github.com/pcr3w/Equilimod/wiki/Blueprints-documentation)
       * [Simple components](https://github.com/pcr3w/Equilimod/wiki/Simple-components-documentation)
       * [Life component](https://github.com/pcr3w/Equilimod/wiki/Life-component-documentation)
+      * [AI components](https://github.com/pcr3w/Equilimod/wiki/AI-component-documentation)
     * [Utility classes](https://github.com/pcr3w/Equilimod/wiki/Utility-documentation)
   * Useful pages
     * [Entity IDs/classifications](https://github.com/pcr3w/Equilimod/wiki/Entity-ids)

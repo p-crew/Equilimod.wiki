@@ -1,4 +1,4 @@
-This page covers the `SoundRegistry` class.
+This page covers the `SoundRegistry` and `SoundEffect` classes.
 
 ***
 
@@ -21,3 +21,11 @@ The `registerMusic` method takes a JavaScript object which **can** have the foll
 | `name` | `String` | Yes | The name of the track that will be displayed to the user. |
 | `music` | `Sound` | Yes | The actual sound that will be played for the music (obtained using `load(...)`). |
 | `locked` | `boolean` | No | True if the piece should be locked initially. |
+
+***
+
+## `SoundEffect`
+This class represents a small sound effect that can be played in-game.
+
+### Constructor
+The constructor takes three arguments: a `Sound` object, a float defining the range of the sound, and a boolean stating whether the sound loops. For example: `new SoundEffect(SoundRegistry.load("test.wav"), 10, false)`.

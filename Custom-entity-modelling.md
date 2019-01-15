@@ -12,7 +12,7 @@ Ensure that when exporting, the following options are chosen, else there may be 
 
 ![](https://i.imgur.com/xj97OHT.png)
 
-Once you export, you should end up with two files (if you've added colour): a MTL and an OBJ file. The names of the object parts are important as they are used to determine the models to show during different growth stages of a living entity.
+Once you export, you should end up with two files (if you've added colour): a MTL and an OBJ file. The names of the object parts are no longer important, but can be useful to help identify model parts when you are modelling. Most of the details in the material file are irrelevant - it is only the `Kd` (diffuse colour) that is used by Equilimod to determine the colour of model parts.
 ```obj
 # Blender v2.79 (sub 0) OBJ File: ''
 # www.blender.org

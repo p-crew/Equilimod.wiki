@@ -30,3 +30,4 @@
     * [Entity IDs/classifications](https://github.com/pcr3w/Equilimod/wiki/Entity-ids)
     * [Task IDs](https://github.com/pcr3w/Equilimod/wiki/Task-IDs)
     * [Classifications explained](https://github.com/pcr3w/Equilimod/wiki/Classifications-explained)
+    * [Custom colours explained](https://github.com/pcr3w/Equilimod/wiki/Custom-colours-explained)

@@ -16,7 +16,7 @@ The constructor takes a single JavaScript object which can have the following pr
 | `dynamic` | `boolean` | Yes | Determines whether the size of the object grows dynamically, or statically (changes size in "blocks"). |
 | `time` | `float` | Yes | The average amount of time that it takes for the entity to fully grow (in-game hours). |
 | `stages` | `int` | Yes | The number of model stages to use. |
-| `subStages` | `int` | If `dynamic` is false | The number of growth stages between each model change. |
+| `subStages` | `int` | If `dynamic` is false | The number of growth stages between each model change. In order to mark an entity as static, this has to be present. |
 
 ***
 

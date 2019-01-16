@@ -13,15 +13,14 @@ The constructor takes a single JavaScript object which can have the following pr
 
 | Name | Type | Required? | Description |
 | -- | -- | -- | -- |
-| `dynamic` | `boolean` | Yes | Determines whether the size of the object grows dynamically, or statically (changes size in "blocks"). |
 | `time` | `float` | Yes | The average amount of time that it takes for the entity to fully grow (in-game hours). |
 | `stages` | `int` | Yes | The number of model stages to use. |
-| `subStages` | `int` | If `dynamic` is false | The number of growth stages between each model change. In order to mark an entity as static, this has to be present. |
+| `subStages` | `int` | No | The number of growth stages between each model change. In order to mark an entity as static, this has to be present (e.g if you want the entity to act as a spreader for a biome). |
 
 ***
 
 ## `SpreaderComponent`
-This component is used to allow non-moving entities to spread a particular biome. The behaviour will not work as expected if the entity has a movement component.
+This component is used to allow non-moving entities to spread a particular biome. The behaviour will not work as expected if the entity has a movement component or any other non-static component.
 
 ### Required other components
 N/A

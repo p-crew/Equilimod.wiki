@@ -86,12 +86,11 @@ components : [
    // this important component allows the plant to appear to grow
    // more information can be found under the "Simple Components" section of the wiki
    new GrowthComponent({
-      // the plant is static, so we would like a more "blocky" animation
-      dynamic : false,
       // the plant should take about 5 hours to grow
       time : 5,
       // there are four growth stages, as we have four models
       stages : 4,
+      // we want the plant to be static so that the spreader component functions correctly
       // each growth stage has one "blocky" sub-stage
       subStages : 1
    }),

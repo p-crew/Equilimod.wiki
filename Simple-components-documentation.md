@@ -123,3 +123,39 @@ The constructor takes a single JavaScript object which can have the following pr
 | `classification` | `String` | Yes | The classification of the entity's prey. |
 | `huntYoung` | `boolean` | No | True if the entity hunts young prey. |
 | `huntOld` | `boolean` | No | True if the entity hunts old prey. |
+
+***
+
+## `HostileComponent`
+This component is used to make an entity hostile towards other entities, attacking them when they get too near.
+
+### Required other components
+- `FightComponent`
+
+### Constructor
+The constructor takes a single JavaScript object which can have the following properties:
+
+| Name | Type | Required? | Description |
+| -- | -- | -- | -- |
+| `classification` | `String` | Yes | The classification of the entities that can be attacked. |
+| `time` | `float` | Yes | The average amount of time between attacks. |
+| `notifyPrey` | `boolean` | No | True if the attacked entities should be notified so that they can attempt to flee. |
+
+***
+
+## `FleeComponent`
+This component allows an entity to attempt to flee from attackers, and even hide in other entities such as rocks.
+
+### Required other components
+- `AIComponent`
+- `MovementComponent`
+
+### Constructor
+The constructor takes a single JavaScript object which can have the following properties:
+
+| Name | Type | Required? | Description |
+| -- | -- | -- | -- |
+| `safeRange` | `float` | Yes | The target range at which an entity considers itself safe from an attacker.
+| `hidingClassification` | `String` | No | The classification of objects that the entity can hide in. |
+| `swims` | `boolean` | Yes | True if the entity can swim to flee from attackers. |
+| `goesOnLand` | `boolean` | Yes | True if the entity can go on land to flee from attackers. |

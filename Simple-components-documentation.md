@@ -91,3 +91,35 @@ The constructor takes a single JavaScript object which has the following propert
 | `timeVariance` | `float` | The amount of time by which the times between sounds can fluctuate. |
 | `sounds` | `SoundEffect[]` | The sound effects that can be made by the entity. |
 | `growthStage` | `int` | The minimum growth stage (model number starting from 0) required in order for the entity to have the ability to make sounds. |
+
+***
+
+## `EquipComponent`
+This utility component defines the mounting points for items that an entity picks up. It does not do anything on its own, but is used in conjunction with other components.
+
+### Required other components
+N/A
+
+### Constructor
+The constructor takes a single array of `Vector3f`s, which define the locations of the mounting points for each model stage the entity has. For example, `new EquipComponent([new Vector3f(1, 0.5, 0.1), new Vector3f(3, 0.75, 0.3)])` defines the mounting points for an entity with two model stages.
+
+***
+
+## `HuntComponent`
+This component is used to allow an entity to hunt down other entities and pick up any meat items (classification of `em`).
+
+### Required other components
+- `AIComponent`
+- `MovementComponent`
+- `FightComponent`
+- `EquipComponent`
+
+### Constructor
+The constructor takes a single JavaScript object which can have the following properties:
+
+| Name | Type | Required? | Description |
+| -- | -- | -- | -- |
+| `range` | `int` | Yes | How far the entity can hunt. |
+| `classification` | `String` | Yes | The classification of the entity's prey. |
+| `huntYoung` | `boolean` | No | True if the entity hunts young prey. |
+| `huntOld` | `boolean` | No | True if the entity hunts old prey. |

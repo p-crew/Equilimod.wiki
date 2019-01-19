@@ -26,6 +26,7 @@
       * [AI components](https://github.com/pcr3w/Equilimod/wiki/AI-component-documentation)
       * [Material component](https://github.com/pcr3w/Equilimod/wiki/Material-component-documentation)
       * [Movement components](https://github.com/pcr3w/Equilimod/wiki/Movement-components-documentation)
+      * [Fight component](https://github.com/pcr3w/Equilimod/wiki/Fight-component-documentation)
     * [Utility classes](https://github.com/pcr3w/Equilimod/wiki/Utility-documentation)
   * Useful pages
     * [Entity IDs/classifications](https://github.com/pcr3w/Equilimod/wiki/Entity-ids)

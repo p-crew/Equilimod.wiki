@@ -94,6 +94,17 @@ The constructor takes a single JavaScript object which has the following propert
 
 ***
 
+## `SoundLooperComponent`
+This component allows an entity to emit a constant sound that moves with it.
+
+### Required other components
+N/A
+
+### Constructor
+The constructor takes a `Sound` and float argument defining the sound that is emitted and the range in which the sound can be heard. For example, `new SoundLooperComponent(SoundRegistry.load("test.wav"), 10)` causes an entity to emit a test sound with a range of 10.
+
+***
+
 ## `EquipComponent`
 This utility component defines the mounting points for items that an entity picks up. It does not do anything on its own, but is used in conjunction with other components.
 

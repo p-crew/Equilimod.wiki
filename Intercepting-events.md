@@ -14,7 +14,7 @@ ModRegistry.registerMod(new Mod({
    init : function() {
       // our event interception will take place here
    }
-});
+}));
 ```
 
 We can now use the `EventBus` to subscribe to certain event types. Full documentation for all of the event classes can be found [here](https://github.com/pcr3w/Equilimod/wiki/Events-documentation), but today we'll just need to use the `PRE_GAME_UPDATE` event.
